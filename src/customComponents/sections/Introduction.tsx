@@ -55,20 +55,44 @@ export const Introduction = () => {
               </div>
             </Reveal>
           </div>
-          <Reveal delay={160}>
+          <Reveal delay={160} className="lg:mt-[20.5rem]">
             <div className="rounded-2xl border border-border/70 bg-card/50 p-6 backdrop-blur-md">
               <p className="font-mono text-xs uppercase text-muted-foreground">
                 Core stack
               </p>
-              <p className="mt-3 text-sm leading-7">
-                React Native · React
-                <br />
-                TypeScript · Python
-                <br />
-                FastAPI · GraphQL
-                <br />
-                AWS Serverless
-              </p>
+              <div
+                className="mt-5 grid grid-cols-4 gap-4"
+                aria-label="Tecnologías principales"
+              >
+                {[
+                  { name: "React", icon: "react" },
+                  { name: "TypeScript", icon: "typescript" },
+                  { name: "HTML5", icon: "html5" },
+                  { name: "Tailwind CSS", icon: "tailwindcss" },
+
+                  // Backend
+                  { name: "Node.js", icon: "nodedotjs" },
+                  { name: "NestJS", icon: "nestjs" },
+                  { name: "FastAPI", icon: "fastapi" },
+
+                  // API
+                  { name: "GraphQL", icon: "graphql" },
+                ].map(({ name, icon }) => (
+                  <div
+                    key={name}
+                    className="flex size-12 items-center justify-center rounded-xl border border-border/70 bg-background/50 p-2.5"
+                    title={name}
+                    aria-label={name}
+                  >
+                    <img
+                      src={`https://cdn.simpleicons.org/${icon}`}
+                      alt={name}
+                      className="size-full object-contain"
+                      loading="lazy"
+                    />
+                  </div>
+                ))}
+              </div>
               <a
                 className="mt-6 inline-flex items-center gap-2 text-sm font-medium transition-colors hover:text-success"
                 href="https://www.linkedin.com/in/joshua-rojas-57434318b"
