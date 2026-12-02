@@ -51,6 +51,4 @@ The production build is generated in `dist/`.
 - The site's sections and their data are organized in `src/customComponents/sections/`.
 - The main page composition is located in `src/PortfolioMain.tsx`.
 
-```
 
-```
