@@ -1,78 +1,56 @@
-# React + TypeScript + Vite
+# Joshua Rojas Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal website showcasing my experience as a software engineer, featured projects, and the technologies I work with. The portfolio is built as a responsive single-page web application that works across mobile and desktop devices.
 
-Currently, two official plugins are available:
+## Sections
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Introduction:** profile, core technologies, and resume download.
+- **Impact:** measurable project outcomes, such as improvements in user registration and account verification.
+- **Projects:** experience in mobile commerce and live auctions, secure authentication, mobile accessibility, and payment infrastructure.
+- **Technical Skills:** mobile and frontend development, backend, data, and cloud services.
+- **Career:** professional experience, education, and certifications.
+- **Contact:** email, phone, and LinkedIn.
 
-## React Compiler
+## Technologies
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React 19 and TypeScript
+- Vite
+- Tailwind CSS 4
+- Lucide React for UI icons
+- Custom-built entrance animations and visual effects
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+The technology icons displayed in the **Core Stack** card are served from [Simple Icons](https://simpleicons.org/).
 
-## Expanding the ESLint configuration
+## Requirements
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Node.js and npm
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Local Development
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Vite will display the local development URL in the terminal.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Available Commands
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev      # Start the development server
+npm run build    # Type-check and generate the production build
+npm run preview  # Preview the production build locally
+npm run lint     # Run ESLint
+```
+
+The production build is generated in `dist/`.
+
+## Project Structure
+
+- The downloadable resume is located at `public/joshuaRojasCV.pdf`.
+- The site's sections and their data are organized in `src/customComponents/sections/`.
+- The main page composition is located in `src/PortfolioMain.tsx`.
+
+```
 
 ```
